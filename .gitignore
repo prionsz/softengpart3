@@ -1,0 +1,59 @@
+## Ignore Visual Studio temporary files, build results, and VS-specific files
+.vs/
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+
+## Build results
+bin/
+obj/
+[Bb]uild/
+[Ll]og/
+
+## NuGet
+*.nupkg
+*.snupkg
+packages/
+.nuget/
+
+## Visual Studio cache files
+*_i.c
+*_p.c
+*.ilk
+*.meta
+*.obj
+*.pch
+*.pdb
+*.pgc
+*.pgd
+*.rsp
+*.sbr
+*.tlb
+*.tli
+*.tlh
+*.tmp
+*.tmp_proj
+*.log
+*.vspscc
+*_i.asm
+*_p.asm
+*.cache
+*.dat
+
+## Backup & auto-save
+*~
+*.bak
+*.tmp
+*.old
+*.orig
+
+## Rider & JetBrains
+.idea/
+*.sln.iml
+
+## VS Code workspace settings
+.vscode/
+
+## Other
+Generated\ Files/
